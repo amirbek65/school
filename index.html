@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Школа №88 — Ташкент, Юнусабадский район</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Mulish:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="pre-ring r1"></div>
+        <div class="pre-ring r2"></div>
+        <div class="pre-ring r3"></div>
+        <div class="pre-logo">88</div>
+        <p class="pre-text">Школа №88 · Ташкент</p>
+    </div>
+
+    <!-- Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Scroll progress -->
+    <div class="scroll-bar" id="scrollBar"></div>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <a href="#hero" class="nav-brand">
+            <div class="nav-emblem"><span>88</span></div>
+            <div class="nav-title-block">
+                <strong>Школа №88</strong>
+                <small>Юнусабадский район · Ташкент</small>
+            </div>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero">Главная</a></li>
+            <li><a href="#about">О школе</a></li>
+            <li><a href="#values">Ценности</a></li>
+            <li><a href="#teachers">Педагоги</a></li>
+            <li><a href="#subjects">Предметы</a></li>
+            <li><a href="#life">Жизнь школы</a></li>
+            <li><a href="#achievements">Достижения</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+        <button class="nav-burger" id="navBurger">
+      <span></span><span></span><span></span>
+    </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-anim">
+            <div class="hb-shape s1"></div>
+            <div class="hb-shape s2"></div>
+            <div class="hb-shape s3"></div>
+            <div class="hb-shape s4"></div>
+        </div>
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge reveal">🇺🇿 Узбекистан · Ташкент · Юнусабадский район</div>
+                <h1 class="hero-h1 reveal">Государственная<br/><em>Школа №88</em></h1>
+                <p class="hero-sub reveal">Воспитываем образованных, нравственных и патриотичных граждан Республики Узбекистан с <strong>1975</strong> года.</p>
+                <div class="hero-cta reveal">
+                    <a href="#about" class="btn btn-primary">О школе</a>
+                    <a href="#contact" class="btn btn-ghost">Записаться</a>
+                </div>
+            </div>
+            <div class="hero-illustration reveal">
+                <div class="school-building">
+                    <div class="sb-flag">🇺🇿</div>
+                    <div class="sb-roof"></div>
+                    <div class="sb-body">
+                        <div class="sb-windows-row">
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                        </div>
+                        <div class="sb-windows-row">
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                            <div class="sb-win"></div>
+                        </div>
+                        <div class="sb-sign">ШКОЛА №88</div>
+                        <div class="sb-door-row">
+                            <div class="sb-side-door"></div>
+                            <div class="sb-door"></div>
+                            <div class="sb-side-door"></div>
+                        </div>
+                    </div>
+                    <div class="sb-ground"></div>
+                    <div class="sb-tree t1">🌳</div>
+                    <div class="sb-tree t2">🌳</div>
+                    <div class="sb-tree t3">🌲</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="hstat reveal" style="--d:0.1s">
+                <span class="hnum" data-target="1200">0</span><span class="hplus">+</span>
+                <span class="hlabel">Учеников</span>
+            </div>
+            <div class="hstat reveal" style="--d:0.2s">
+                <span class="hnum" data-target="85">0</span>
+                <span class="hlabel">Педагогов</span>
+            </div>
+            <div class="hstat reveal" style="--d:0.3s">
+                <span class="hnum" data-target="48">0</span>
+                <span class="hlabel">Лет работы</span>
+            </div>
+            <div class="hstat reveal" style="--d:0.4s">
+                <span class="hnum" data-target="97">0</span><span class="hplus">%</span>
+                <span class="hlabel">Успеваемость</span>
+            </div>
+        </div>
+        <a href="#about" class="scroll-hint">
+            <span>ЛИСТАТЬ</span>
+            <div class="sh-line"></div>
+        </a>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker">
+        <div class="ticker-track">
+            <span>📚 ЗНАНИЯ</span><span class="td">✦</span>
+            <span>🎓 ОБРАЗОВАНИЕ</span><span class="td">✦</span>
+            <span>🏆 ДОСТИЖЕНИЯ</span><span class="td">✦</span>
+            <span>🇺🇿 УЗБЕКИСТАН</span><span class="td">✦</span>
+            <span>🌟 БУДУЩЕЕ</span><span class="td">✦</span>
+            <span>💡 НАУКА</span><span class="td">✦</span>
+            <span>🤝 ДРУЖБА</span><span class="td">✦</span>
+            <span>📚 ЗНАНИЯ</span><span class="td">✦</span>
+            <span>🎓 ОБРАЗОВАНИЕ</span><span class="td">✦</span>
+            <span>🏆 ДОСТИЖЕНИЯ</span><span class="td">✦</span>
+            <span>🇺🇿 УЗБЕКИСТАН</span><span class="td">✦</span>
+            <span>🌟 БУДУЩЕЕ</span><span class="td">✦</span>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-layout">
+                <div class="about-visual">
+                    <div class="av-main reveal">
+                        <div class="av-icon">🏫</div>
+                        <h3>Школа №88</h3>
+                        <p>Юнусабадский район<br/>г. Ташкент, Узбекистан</p>
+                        <div class="av-year">С 1975 года</div>
+                    </div>
+                    <div class="av-float f1 reveal">
+                        <span class="avf-i">🏅</span>
+                        <strong>Лучшая школа</strong>
+                        <small>района 2023</small>
+                    </div>
+                    <div class="av-float f2 reveal">
+                        <span class="avf-i">📊</span>
+                        <strong>Топ-10</strong>
+                        <small>школ Ташкента</small>
+                    </div>
+                    <div class="av-ring ra"></div>
+                    <div class="av-ring rb"></div>
+                </div>
+                <div class="about-text">
+                    <div class="sec-tag reveal">01 — О ШКОЛЕ</div>
+                    <h2 class="sec-title reveal">Школа, где<br/><em>рождаются таланты</em></h2>
+                    <p class="about-p reveal">Государственная общеобразовательная школа №88 расположена в живописном <strong>Юнусабадском районе</strong> столицы Узбекистана — города Ташкента. Это один из самых современных и развитых районов города, где ценят образование и стремятся
+                        к прогрессу.</p>
+                    <p class="about-p reveal">Наша школа работает с <strong>1975 года</strong> и за эти десятилетия воспитала тысячи успешных выпускников — учёных, врачей, инженеров, государственных деятелей и предпринимателей. Каждый год через наши двери проходят более <strong>1200 учеников</strong>                        с 1 по 11 классы.</p>
+                    <p class="about-p reveal">Мы придерживаемся государственного стандарта образования Республики Узбекистан, внедряя передовые методики обучения и развивая критическое мышление, творческие способности и патриотизм у каждого ученика.</p>
+                    <div class="about-feats reveal">
+                        <div class="feat"><span>✅</span> Государственная аккредитация</div>
+                        <div class="feat"><span>✅</span> Современные лаборатории</div>
+                        <div class="feat"><span>✅</span> Спортивный зал и стадион</div>
+                        <div class="feat"><span>✅</span> Библиотека с 20 000 книг</div>
+                        <div class="feat"><span>✅</span> Компьютерные классы</div>
+                        <div class="feat"><span>✅</span> Столовая и медпункт</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="values section" id="values">
+        <div class="values-bg"></div>
+        <div class="container">
+            <div class="sec-tag light reveal">02 — НАШИ ЦЕННОСТИ</div>
+            <h2 class="sec-title light reveal">Принципы, которыми<br/><em>живёт наша школа</em></h2>
+            <p class="sec-sub light reveal">Четыре кита нашего образования</p>
+            <div class="values-grid">
+                <div class="val-card reveal" style="--d:0s; --vc:#3b82f6">
+                    <div class="vc-num">01</div>
+                    <div class="vc-icon">📖</div>
+                    <h3>Знания</h3>
+                    <p>Глубокое и качественное образование — основа успешного будущего каждого ученика. Мы учим не только фактам, но и умению думать самостоятельно.</p>
+                </div>
+                <div class="val-card reveal" style="--d:0.15s; --vc:#10b981">
+                    <div class="vc-num">02</div>
+                    <div class="vc-icon">🤝</div>
+                    <h3>Уважение</h3>
+                    <p>Уважение к учителям, одноклассникам, родителям и обществу — фундамент воспитания в нашей школе. Мы учим уважать разных людей.</p>
+                </div>
+                <div class="val-card reveal" style="--d:0.3s; --vc:#f59e0b">
+                    <div class="vc-num">03</div>
+                    <div class="vc-icon">🇺🇿</div>
+                    <h3>Патриотизм</h3>
+                    <p>Любовь к Родине — Узбекистану, уважение к истории, традициям и великой культуре нашего народа воспитывается на каждом уроке.</p>
+                </div>
+                <div class="val-card reveal" style="--d:0.45s; --vc:#8b5cf6">
+                    <div class="vc-num">04</div>
+                    <div class="vc-icon">🚀</div>
+                    <h3>Развитие</h3>
+                    <p>Постоянный личностный рост, стремление к новым знаниям и готовность к вызовам современного мира — наш главный ориентир.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEACHERS -->
+    <section class="teachers section" id="teachers">
+        <div class="container">
+            <div class="sec-tag reveal">03 — ПЕДАГОГИЧЕСКИЙ КОЛЛЕКТИВ</div>
+            <h2 class="sec-title reveal">Наши <em>замечательные</em><br/>учителя</h2>
+            <p class="sec-sub reveal">85 опытных, любящих своё дело педагогов — главная гордость школы</p>
+            <div class="teachers-grid">
+                <div class="tc reveal" style="--d:0s; --tac:#3b82f6">
+                    <div class="tc-ava">
+                        <div class="tca-bg" style="background:linear-gradient(135deg,#3b82f6,#1d4ed8)">АШ</div>
+                    </div>
+                    <div class="tc-body">
+                        <h3>Азизова Шахло Рахматовна</h3>
+                        <span class="tc-role">Директор школы</span>
+                        <p>Заслуженный учитель Республики Узбекистан. Стаж — 30 лет. Под её руководством школа входит в топ-10 лучших школ Ташкента.</p>
+                        <div class="tc-tags"><span>30 лет стажа</span><span>Заслуженный учитель</span></div>
+                    </div>
+                </div>
+                <div class="tc reveal" style="--d:0.1s; --tac:#10b981">
+                    <div class="tc-ava">
+                        <div class="tca-bg" style="background:linear-gradient(135deg,#10b981,#047857)">ХБ</div>
+                    </div>
+                    <div class="tc-body">
+                        <h3>Хасанов Бахтиёр Умарович</h3>
+                        <span class="tc-role">Учитель математики</span>
+                        <p>Победитель республиканских олимпиад. Его ученики ежегодно поступают в ведущие университеты страны и зарубежья.</p>
+                        <div class="tc-tags"><span>20 лет стажа</span><span>Олимпиадник</span></div>
+                    </div>
+                </div>
+                <div class="tc reveal" style="--d:0.2s; --tac:#f59e0b">
+                    <div class="tc-ava">
+                        <div class="tca-bg" style="background:linear-gradient(135deg,#f59e0b,#b45309)">КН</div>
+                    </div>
+                    <div class="tc-body">
+                        <h3>Каримова Нилуфар Алимовна</h3>
+                        <span class="tc-role">Английский язык</span>
+                        <p>Магистр лингвистики, прошла стажировку в Великобритании. Её ученики свободно говорят на трёх языках.</p>
+                        <div class="tc-tags"><span>15 лет стажа</span><span>3 языка</span></div>
+                    </div>
+                </div>
+                <div class="tc reveal" style="--d:0.3s; --tac:#8b5cf6">
+                    <div class="tc-ava">
+                        <div class="tca-bg" style="background:linear-gradient(135deg,#8b5cf6,#5b21b6)">ЮС</div>
+                    </div>
+                    <div class="tc-body">
+                        <h3>Юсупов Санжар Нурмуродович</h3>
+                        <span class="tc-role">История Узбекистана</span>
+                        <p>Автор учебных пособий по истории. Вдохновляет учеников любить и знать историю своей великой Родины.</p>
+                        <div class="tc-tags"><span>18 лет стажа</span><span>Автор пособий</span></div>
+                    </div>
+                </div>
+                <div class="tc reveal" style="--d:0.4s; --tac:#ef4444">
+                    <div class="tc-ava">
+                        <div class="tca-bg" style="background:linear-gradient(135deg,#ef4444,#991b1b)">МГ</div>
+                    </div>
+                    <div class="tc-body">
+                        <h3>Мирзаева Гулнора Шухратовна</h3>
+                        <span class="tc-role">Химия и биология</span>
+                        <p>Кандидат наук. Оборудовала лучшую лабораторию района. Её уроки — настоящие научные открытия для детей.</p>
+                        <div class="tc-tags"><span>22 года стажа</span><span>Кандидат наук</span></div>
+                    </div>
+                </div>
+                <div class="tc reveal" style="--d:0.5s; --tac:#06b6d4">
+                    <div class="tc-ava">
+                        <div class="tca-bg" style="background:linear-gradient(135deg,#06b6d4,#0e7490)">РА</div>
+                    </div>
+                    <div class="tc-body">
+                        <h3>Рахимов Алишер Ботирович</h3>
+                        <span class="tc-role">Физкультура и спорт</span>
+                        <p>Мастер спорта по борьбе. Тренирует школьную сборную, побеждающую на районных соревнованиях каждый год.</p>
+                        <div class="tc-tags"><span>12 лет стажа</span><span>Мастер спорта</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUBJECTS -->
+    <section class="subjects section" id="subjects">
+        <div class="container">
+            <div class="sec-tag reveal">04 — УЧЕБНЫЙ ПЛАН</div>
+            <h2 class="sec-title reveal"><em>Полная программа</em><br/>обучения с 1 по 11 класс</h2>
+            <p class="sec-sub reveal">Всестороннее развитие каждого ученика через широкий спектр дисциплин</p>
+            <div class="subj-grid">
+                <div class="sc reveal" style="--sc:#3b82f6;--d:0s"><span class="sc-i">📐</span>
+                    <h3>Математика</h3>
+                    <p>Алгебра, геометрия, статистика и математический анализ</p>
+                </div>
+                <div class="sc reveal" style="--sc:#f59e0b;--d:0.05s"><span class="sc-i">⚡</span>
+                    <h3>Физика</h3>
+                    <p>Механика, термодинамика, электричество, оптика</p>
+                </div>
+                <div class="sc reveal" style="--sc:#10b981;--d:0.1s"><span class="sc-i">🧪</span>
+                    <h3>Химия</h3>
+                    <p>Органическая и неорганическая химия, лабораторные работы</p>
+                </div>
+                <div class="sc reveal" style="--sc:#8b5cf6;--d:0.15s"><span class="sc-i">🌿</span>
+                    <h3>Биология</h3>
+                    <p>Ботаника, зоология, анатомия, экология</p>
+                </div>
+                <div class="sc reveal" style="--sc:#ef4444;--d:0.2s"><span class="sc-i">🗺️</span>
+                    <h3>История</h3>
+                    <p>История Узбекистана, всемирная история, краеведение</p>
+                </div>
+                <div class="sc reveal" style="--sc:#06b6d4;--d:0.25s"><span class="sc-i">📝</span>
+                    <h3>Узбекский язык</h3>
+                    <p>Грамматика, литература, узбекская классика</p>
+                </div>
+                <div class="sc reveal" style="--sc:#d946ef;--d:0.3s"><span class="sc-i">🇬🇧</span>
+                    <h3>Английский язык</h3>
+                    <p>Разговорная практика, грамматика, международные экзамены</p>
+                </div>
+                <div class="sc reveal" style="--sc:#f97316;--d:0.35s"><span class="sc-i">💻</span>
+                    <h3>Информатика</h3>
+                    <p>Программирование, офисные программы, цифровая грамотность</p>
+                </div>
+                <div class="sc reveal" style="--sc:#14b8a6;--d:0.4s"><span class="sc-i">🔢</span>
+                    <h3>Русский язык</h3>
+                    <p>Грамматика, русская литература, сочинения</p>
+                </div>
+                <div class="sc reveal" style="--sc:#84cc16;--d:0.45s"><span class="sc-i">🎨</span>
+                    <h3>Искусство</h3>
+                    <p>Изобразительное искусство, музыка, национальное творчество</p>
+                </div>
+                <div class="sc reveal" style="--sc:#ec4899;--d:0.5s"><span class="sc-i">⚽</span>
+                    <h3>Физкультура</h3>
+                    <p>ОФП, командные виды спорта, национальные виды борьбы</p>
+                </div>
+                <div class="sc reveal" style="--sc:#a855f7;--d:0.55s"><span class="sc-i">📐</span>
+                    <h3>Технология</h3>
+                    <p>Черчение, труд, основы инженерного мышления</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SCHOOL LIFE -->
+    <section class="schoollife section" id="life">
+        <div class="container">
+            <div class="sec-tag reveal">05 — ЖИЗНЬ ШКОЛЫ</div>
+            <h2 class="sec-title reveal">Яркая и <em>насыщенная</em><br/>жизнь каждый день</h2>
+            <p class="sec-sub reveal">У нас всегда что-то происходит — праздники, конкурсы, соревнования!</p>
+        </div>
+        <div class="life-scroll-wrap">
+            <div class="life-scroll">
+                <div class="lc reveal" style="--d:0s; --lcc:#fbbf24">
+                    <div class="lc-top"><span class="lc-e">🎉</span><span>1 сентября</span></div>
+                    <h3>День знаний</h3>
+                    <p>Торжественная линейка с первоклассниками. Цветы, шары, улыбки и напутственное слово директора.</p>
+                    <div class="lc-tag">Праздник</div>
+                </div>
+                <div class="lc reveal" style="--d:0.1s; --lcc:#34d399">
+                    <div class="lc-top"><span class="lc-e">🏆</span><span>Весь год</span></div>
+                    <h3>Олимпиады</h3>
+                    <p>Школьные, районные и республиканские олимпиады по всем предметам. Призовые места каждый год.</p>
+                    <div class="lc-tag">Академия</div>
+                </div>
+                <div class="lc reveal" style="--d:0.2s; --lcc:#60a5fa">
+                    <div class="lc-top"><span class="lc-e">⚽</span><span>Ежемесячно</span></div>
+                    <h3>Спортивные турниры</h3>
+                    <p>Соревнования по футболу, баскетболу, волейболу и национальным видам борьбы.</p>
+                    <div class="lc-tag">Спорт</div>
+                </div>
+                <div class="lc reveal" style="--d:0.3s; --lcc:#f472b6">
+                    <div class="lc-top"><span class="lc-e">🎭</span><span>2 раза в год</span></div>
+                    <h3>Театральные постановки</h3>
+                    <p>Школьный театр ставит спектакли по произведениям узбекских и мировых классиков.</p>
+                    <div class="lc-tag">Творчество</div>
+                </div>
+                <div class="lc reveal" style="--d:0.4s; --lcc:#a78bfa">
+                    <div class="lc-top"><span class="lc-e">🌸</span><span>21 марта</span></div>
+                    <h3>Навруз байрами</h3>
+                    <p>Красочное празднование Навруза — национального праздника весны и обновления Узбекистана!</p>
+                    <div class="lc-tag">Национальный праздник</div>
+                </div>
+                <div class="lc reveal" style="--d:0.5s; --lcc:#fb923c">
+                    <div class="lc-top"><span class="lc-e">🔬</span><span>Ежегодно</span></div>
+                    <h3>Научные ярмарки</h3>
+                    <p>Ученики представляют свои проекты. Лучшие работы отправляются на республиканские конкурсы.</p>
+                    <div class="lc-tag">Наука</div>
+                </div>
+                <div class="lc reveal" style="--d:0.6s; --lcc:#2dd4bf">
+                    <div class="lc-top"><span class="lc-e">🎓</span><span>Июнь</span></div>
+                    <h3>Выпускной вечер</h3>
+                    <p>Незабываемый праздник для одиннадцатиклассников. Слёзы радости и начало нового пути.</p>
+                    <div class="lc-tag">Праздник</div>
+                </div>
+                <div class="lc reveal" style="--d:0.7s; --lcc:#f43f5e">
+                    <div class="lc-top"><span class="lc-e">🇺🇿</span><span>1 сентября</span></div>
+                    <h3>День независимости</h3>
+                    <p>Торжественные мероприятия в честь Дня независимости Республики Узбекистан.</p>
+                    <div class="lc-tag">Патриотизм</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="achievements section" id="achievements">
+        <div class="ach-bg"></div>
+        <div class="container">
+            <div class="sec-tag light reveal">06 — ДОСТИЖЕНИЯ</div>
+            <h2 class="sec-title light reveal">Мы <em>гордимся</em><br/>нашими результатами</h2>
+            <div class="ach-layout">
+                <div class="ach-big reveal">
+                    <div class="ach-num" data-target="500">0</div>
+                    <span class="ach-plus">+</span>
+                    <p>Медалистов за всю историю школы</p>
+                </div>
+                <div class="ach-cards">
+                    <div class="ach-card reveal" style="--d:0.1s"><span>🥇</span><strong>15 призовых мест</strong>
+                        <p>Республиканские олимпиады 2023</p>
+                    </div>
+                    <div class="ach-card reveal" style="--d:0.2s"><span>🎓</span><strong>98% выпускников</strong>
+                        <p>Поступают в ВУЗы</p>
+                    </div>
+                    <div class="ach-card reveal" style="--d:0.3s"><span>🏆</span><strong>Лучшая школа района</strong>
+                        <p>По итогам 2022–2023 года</p>
+                    </div>
+                    <div class="ach-card reveal" style="--d:0.4s"><span>💻</span><strong>3 победы на IT-олимпиадах</strong>
+                        <p>Лидеры в сфере технологий</p>
+                    </div>
+                    <div class="ach-card reveal" style="--d:0.5s"><span>⚽</span><strong>Чемпионы района</strong>
+                        <p>Футбол и баскетбол</p>
+                    </div>
+                    <div class="ach-card reveal" style="--d:0.6s"><span>🎨</span><strong>Гран-при конкурса искусств</strong>
+                        <p>Республиканский уровень</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- YUNUSABAD -->
+    <section class="yunusabad section">
+        <div class="container">
+            <div class="yu-layout">
+                <div class="yu-text">
+                    <div class="sec-tag reveal">НАШЕ МЕСТО НА КАРТЕ</div>
+                    <h2 class="sec-title reveal">Юнусабадский<br/><em>район Ташкента</em></h2>
+                    <p class="about-p reveal">Юнусабадский район — один из крупнейших и наиболее динамично развивающихся районов столицы Узбекистана. Здесь живут более 400 000 человек, работают ведущие университеты, клиники, торговые центры и красивые парки.</p>
+                    <p class="about-p reveal">Район известен своей чистотой, зелёными бульварами и высоким уровнем жизни. Именно здесь, в самом сердце Юнусабада, с гордостью стоит наша Школа №88.</p>
+                    <div class="yu-facts reveal">
+                        <div class="yf"><span>🏙️</span>
+                            <div><strong>Город Ташкент</strong>
+                                <p>Столица Республики Узбекистан, 3 млн жителей</p>
+                            </div>
+                        </div>
+                        <div class="yf"><span>📍</span>
+                            <div><strong>Юнусабадский район</strong>
+                                <p>Один из 11 районов Ташкента</p>
+                            </div>
+                        </div>
+                        <div class="yf"><span>🚇</span>
+                            <div><strong>Удобная инфраструктура</strong>
+                                <p>Метро, автобусы, широкие проспекты</p>
+                            </div>
+                        </div>
+                        <div class="yf"><span>🌳</span>
+                            <div><strong>Зелёный район</strong>
+                                <p>Парки, аллеи и уютные дворы</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="yu-map reveal">
+                    <div class="map-wrap">
+                        <div class="map-grid"></div>
+                        <div class="map-pin">
+                            <div class="mp-ring ra"></div>
+                            <div class="mp-ring rb"></div>
+                            <div class="mp-dot"></div>
+                            <div class="mp-label">Школа №88</div>
+                        </div>
+                        <div class="map-streets">
+                            <div class="ms h1"></div>
+                            <div class="ms h2"></div>
+                            <div class="ms v1"></div>
+                            <div class="ms v2"></div>
+                        </div>
+                        <div class="map-city-label">Юнусабадский район<br/>г. Ташкент</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-sec">
+        <div class="container">
+            <div class="quote-block reveal">
+                <div class="qb-bg"></div>
+                <div class="qb-mark">"</div>
+                <blockquote>Наша главная задача — дать каждому ребёнку не просто знания, но и крылья, чтобы он мог достичь самых высоких вершин. Школа №88 — это не просто здание, это большая семья.</blockquote>
+                <div class="qb-author">
+                    <div class="qb-ava">АШ</div>
+                    <div>
+                        <strong>Азизова Шахло Рахматовна</strong>
+                        <span>Директор школы №88</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="ci">
+                    <div class="sec-tag reveal">07 — КОНТАКТЫ</div>
+                    <h2 class="sec-title reveal">Свяжитесь<br/><em>с нами</em></h2>
+                    <p class="about-p reveal">Двери нашей школы всегда открыты. Приходите, звоните или пишите — мы рады вам!</p>
+                    <div class="ci-list reveal">
+                        <div class="ci-item">
+                            <div class="ci-ico">📍</div>
+                            <div><strong>Адрес</strong>
+                                <p>Юнусабадский район, г. Ташкент,<br/>Республика Узбекистан</p>
+                            </div>
+                        </div>
+                        <div class="ci-item">
+                            <div class="ci-ico">📞</div>
+                            <div><strong>Телефон</strong>
+                                <p>+998 71 XXX-XX-XX</p>
+                            </div>
+                        </div>
+                        <div class="ci-item">
+                            <div class="ci-ico">📧</div>
+                            <div><strong>Email</strong>
+                                <p>school88@edu.tashkent.uz</p>
+                            </div>
+                        </div>
+                        <div class="ci-item">
+                            <div class="ci-ico">🕐</div>
+                            <div><strong>Режим работы</strong>
+                                <p>Пн–Сб: 08:00 – 17:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="cf reveal" id="contactForm">
+                    <h3>Написать нам</h3>
+                    <div class="form-row">
+                        <div class="fg"><input type="text" id="fn" placeholder=" " required/><label for="fn">Ваше имя</label></div>
+                        <div class="fg"><input type="tel" id="fp" placeholder=" " required/><label for="fp">Телефон</label></div>
+                    </div>
+                    <div class="fg"><input type="email" id="fe" placeholder=" " required/><label for="fe">Email адрес</label></div>
+                    <div class="fg">
+                        <select id="fs"><option value="">Выберите тему</option><option>Запись в школу</option><option>Вопрос о поступлении</option><option>Расписание занятий</option><option>Работа в школе</option><option>Другой вопрос</option></select>
+                        <label for="fs">Тема</label>
+                    </div>
+                    <div class="fg"><textarea id="fm" rows="4" placeholder=" " required></textarea><label for="fm">Сообщение</label></div>
+                    <button type="submit" class="btn btn-primary btn-full"><span>Отправить сообщение</span> <span>→</span></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="ft-brand">
+                    <div class="ft-emb">88</div>
+                    <div>
+                        <strong>Государственная школа №88</strong>
+                        <p>Юнусабадский район · Ташкент · Узбекистан</p>
+                    </div>
+                </div>
+                <div class="ft-nav">
+                    <h4>Разделы</h4>
+                    <a href="#about">О школе</a>
+                    <a href="#teachers">Педагоги</a>
+                    <a href="#subjects">Предметы</a>
+                    <a href="#life">Жизнь школы</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+                <div class="ft-nav">
+                    <h4>Информация</h4>
+                    <a href="#">Расписание</a>
+                    <a href="#">Документы</a>
+                    <a href="#">Новости</a>
+                    <a href="#">Для родителей</a>
+                    <a href="#">Для учеников</a>
+                </div>
+                <div class="ft-motto">
+                    <div class="fm-flag">🇺🇿</div>
+                    <p>"Знания — сила,<br/>образование — будущее"</p>
+                    <small>Девиз школы №88</small>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Государственная общеобразовательная школа №88 · Юнусабадский район · Ташкент</p>
+                <p>Министерство народного образования Республики Узбекистан</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
